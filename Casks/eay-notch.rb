@@ -8,7 +8,7 @@ cask "eay-notch" do
   homepage "https://github.com/Eay-Core/eay-notch"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "eay-notch.app"
 
