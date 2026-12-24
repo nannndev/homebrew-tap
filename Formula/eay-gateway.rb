@@ -1,26 +1,26 @@
 # Template rendered by .github/workflows/release.yml into nannndev/homebrew-tap/Formula/eay-gateway.rb.
-# 0.20.0 and @SHA_*@ are filled in from the release's SHA256SUMS.txt.
+# 0.20.1 and @SHA_*@ are filled in from the release's SHA256SUMS.txt.
 class EayGateway < Formula
   desc "Local OpenAI/Anthropic-compatible AI core runtime for your subscriptions and API keys (eay-core)"
   homepage "https://github.com/Eay-Core/eay-core"
-  version "0.20.0"
+  version "0.20.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Eay-Core/eay-core/releases/download/v#{version}/eay-gateway-aarch64-apple-darwin"
-      sha256 "64ac15df0754a57b73b2a1637b6e842d9520a881132f081472d2ded7cbc255a5"
+      sha256 "5f412b1c3b9ab8b4608efb53b84bb6dd12d59bacc041094df71a358dc626f078"
     end
     on_intel do
       url "https://github.com/Eay-Core/eay-core/releases/download/v#{version}/eay-gateway-x86_64-apple-darwin"
-      sha256 "c5bf4f6a01308a524c2650f6ba3be2aace457411f5544ec727e88488a7c7a809"
+      sha256 "4a91e1880f40c6feb4c4a00acafd41ce6389894c0b178fe6d1aac6ac3628a3ec"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Eay-Core/eay-core/releases/download/v#{version}/eay-gateway-x86_64-unknown-linux-gnu"
-      sha256 "48fad526700a7f679df39fafd3d738c7521bb06fa00bd65a83f4f68f26cf3b5f"
+      sha256 "d566980fa127a03e976029d4b0eecfd683c8b00af85295f8508b698f4a68d287"
     end
   end
 
@@ -29,7 +29,7 @@ class EayGateway < Formula
   end
 
   service do
-    run [opt_bin/"eay-gateway"]
+    run [opt_bin/"eay-gateway", "--wait"]
     keep_alive successful_exit: false
     log_path var/"log/eay-gateway.log"
     error_log_path var/"log/eay-gateway.log"
