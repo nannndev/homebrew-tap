@@ -1,6 +1,6 @@
 cask "eay-notch" do
-  version "0.6.0"
-  sha256 "c4e44ac86759b0175905ed478423bb1d8d7e0be86e5f9e3f87252145f9aa2686"
+  version "0.6.1"
+  sha256 "dc229ac3e8fc0c83a8e5cc1a357c2e5c0f6146f8513c3ea95f91ebb54ac4dbd3"
 
   url "https://github.com/Eay-Core/eay-notch/releases/download/v#{version}/eay-notch-v#{version}-macos-arm64.zip"
   name "eay-notch"
