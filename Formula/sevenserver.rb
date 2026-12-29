@@ -6,8 +6,8 @@ require "language/node"
 class Sevenserver < Formula
   desc "Self-hosted dashboard for your servers: monitoring, terminal, Docker, Nginx, and AI gateway"
   homepage "https://github.com/nannndev/7server"
-  url "https://github.com/nannndev/7server/releases/download/v0.11.0/nannndev-7server-0.11.0.tgz"
-  sha256 "11bbce0d46c502164f17419fb2822b350b2e05eee86a266b2dc1c80c7a67b26c"
+  url "https://github.com/nannndev/7server/releases/download/v0.12.0/nannndev-7server-0.12.0.tgz"
+  sha256 "8e4e2bc34e615b44313e88c77702ad00c1f959c0b40aa6d23505d9b0e00042dd"
   license "MIT"
 
   depends_on "node"
